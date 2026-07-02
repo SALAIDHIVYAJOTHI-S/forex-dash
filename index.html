@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ForexDash | Currency Intelligence</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+    <div class="app-container">
+        <header>
+            <h1>Forex<span>Dash</span></h1>
+            <p>Real-time conversion & market trends</p>
+        </header>
+
+        <div class="converter-card">
+            <div class="input-group">
+                <label>Amount</label>
+                <input type="number" id="amount" value="1" min="1">
+            </div>
+
+            <div class="selection-group">
+                <select id="fromCurrency"></select>
+                <div class="swap-icon">⇄</div>
+                <select id="toCurrency"></select>
+            </div>
+
+            <button id="convertBtn">Convert Now</button>
+
+            <div class="result-area">
+                <h2 id="resultText">Select Currencies</h2>
+                <p id="lastUpdated">Rates update automatically</p>
+            </div>
+        </div>
+
+        <div class="chart-container">
+            <canvas id="forexChart"></canvas>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
